@@ -1,0 +1,28 @@
+# ROS 2 / colcon generated files
+build/
+install/
+log/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Temporary backups
+*.backup
+*.pre_disarm_backup
+
+# Generated runtime logs
+*.log
+
+# Development backups
+*.before_*
+*.pre_*
+*.timestamp_backup
+*.hold_duration.backup
+*.ack_backup
+*.source_timestamp_backup
+*.goal_backup
+*_backup
+*.backup
