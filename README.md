@@ -239,6 +239,10 @@ Rebuild the package and inspect the detailed test output:
 ```bash
 colcon test-result --verbose
 ```
+## Demonstration Video
+
+[Watch the UAV–UGV Mission Demonstration](<Screencast from Rabu 02 Dis 2026 01:41:40 AM +08.webm>)
+
 
 ## 15. Author
 
